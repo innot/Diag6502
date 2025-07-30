@@ -3277,6 +3277,16 @@
 		)
 		(uuid "086f5e13-f08d-485f-b1ee-bcf849a9dd73")
 	)
+	(wire
+		(pts
+			(xy 68.58 67.31) (xy 73.66 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b3410e6-cd01-4ba4-94b8-10c738c846ea")
+	)
 	(bus
 		(pts
 			(xy 160.02 53.34) (xy 160.02 55.88)
@@ -6879,6 +6889,16 @@
 				(justify right)
 			)
 		)
+		(pin "VBUS_DET" output
+			(at 68.58 67.31 0)
+			(uuid "c4c4c18f-aa76-4ab1-8b34-f892bf102d68")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "Diag6502rp"
 				(path "/2439caa5-1b7d-40de-b309-64357b0b1cd3"
@@ -6949,6 +6969,16 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "VBUS_DET" input
+			(at 73.66 67.31 180)
+			(uuid "5b36d95c-4773-4e67-872c-5cb4e79aa109")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances

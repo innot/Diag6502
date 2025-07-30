@@ -59,50 +59,16 @@
         }
       ],
       "drc_exclusions": [
-        [
-          "courtyards_overlap|135672545|71363784|492dede6-7ca7-4a12-b2ee-464a1783b427|1db204a9-1c06-4ca5-bba0-62064ac56d31",
-          ""
-        ],
-        [
-          "courtyards_overlap|159475000|29718845|1a23061f-a41e-432e-95d7-c0e462f0a8bd|5e82748a-f138-439e-9f20-2657d1a0b640",
-          ""
-        ],
-        [
-          "courtyards_overlap|161072545|71363784|1a23061f-a41e-432e-95d7-c0e462f0a8bd|872f4a36-165b-406c-9336-bde4b871c27d",
-          ""
-        ],
-        [
-          "hole_clearance|145640000|26605000|5a3624b4-b8a0-4ac9-b285-826f7818f351|28d06f60-ceeb-4375-925a-376f6be10503",
-          ""
-        ],
-        [
-          "hole_clearance|145640000|26605000|5a3624b4-b8a0-4ac9-b285-826f7818f351|384df427-d6da-4a7e-aa81-33c878b4de86",
-          ""
-        ],
-        [
-          "hole_clearance|145840000|26605000|5a3624b4-b8a0-4ac9-b285-826f7818f351|5cd95fa6-5b37-410c-85a4-0e845ab4ba3e",
-          ""
-        ],
-        [
-          "hole_clearance|145840000|26605000|5a3624b4-b8a0-4ac9-b285-826f7818f351|6bc3d8d5-6460-4229-9a6d-20b310e52fc9",
-          ""
-        ],
-        [
-          "hole_clearance|151240000|26605000|f955a4f0-a9e8-441c-90d1-8fb5b0b1ac7f|5bbabdc5-c69e-4255-9ea8-acf265f0bbe1",
-          ""
-        ],
-        [
-          "hole_clearance|151240000|26605000|f955a4f0-a9e8-441c-90d1-8fb5b0b1ac7f|c7fa32d9-b872-4292-9975-7a8c04c93129",
-          ""
-        ],
-        [
-          "hole_clearance|151440000|26605000|f955a4f0-a9e8-441c-90d1-8fb5b0b1ac7f|2e82c816-c98a-43cd-bacf-af57eb4bcf62",
-          ""
-        ],
-        [
-          "hole_clearance|151440000|26605000|f955a4f0-a9e8-441c-90d1-8fb5b0b1ac7f|71fd51c9-e79e-4035-a3fc-f993f87e1aed",
-          ""
-        ]
+        "courtyards_overlap|135672545|71363784|865a2a85-1b0e-4970-92d7-367109c446fa|4187d0b3-67b1-4939-9512-00f5bb3df1a7",
+        "courtyards_overlap|161072545|71363784|df976dd9-3c73-4ef9-a2da-181fa89ad062|f0912aa5-ccf5-41af-9939-b91b1f209671",
+        "hole_clearance|145640000|27380000|010479c9-d1fc-49cd-9ef1-a3100f9ea9a6|c65c49bc-dec6-4457-a2aa-fe060a19fa3f",
+        "hole_clearance|145640000|27380000|010479c9-d1fc-49cd-9ef1-a3100f9ea9a6|ad6e87f8-a0ca-4f81-a64f-74c1ebe7efd5",
+        "hole_clearance|145840000|27380000|010479c9-d1fc-49cd-9ef1-a3100f9ea9a6|33c82300-b9ae-41ef-9676-996462a814f8",
+        "hole_clearance|145840000|27380000|010479c9-d1fc-49cd-9ef1-a3100f9ea9a6|3eafb778-e827-4f15-a634-ebb5040628ba",
+        "hole_clearance|151240000|27380000|079d472c-5e1e-4dcd-8acd-77058d871096|c6b98fa7-e9a1-4821-90f0-55747965b81e",
+        "hole_clearance|151240000|27380000|079d472c-5e1e-4dcd-8acd-77058d871096|51d2359b-b0d1-43dc-9cfb-8c881de515a6",
+        "hole_clearance|151440000|27380000|079d472c-5e1e-4dcd-8acd-77058d871096|ed692dfb-af04-451e-8b22-b2358e4b2869",
+        "hole_clearance|151440000|27380000|079d472c-5e1e-4dcd-8acd-77058d871096|6187dfb0-49ef-4de7-bde0-bce9ab34a1d2"
       ],
       "meta": {
         "version": 2
@@ -177,7 +143,7 @@
         "min_hole_to_hole": 0.3,
         "min_microvia_diameter": 0.0,
         "min_microvia_drill": 0.0,
-        "min_resolved_spokes": 1,
+        "min_resolved_spokes": 2,
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.15,
@@ -200,7 +166,7 @@
       "teardrop_parameters": [
         {
           "td_allow_use_two_tracks": true,
-          "td_curve_segcount": 0,
+          "td_curve_segcount": 1,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -211,7 +177,7 @@
         },
         {
           "td_allow_use_two_tracks": true,
-          "td_curve_segcount": 0,
+          "td_curve_segcount": 1,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -222,7 +188,7 @@
         },
         {
           "td_allow_use_two_tracks": true,
-          "td_curve_segcount": 0,
+          "td_curve_segcount": 1,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -313,7 +279,7 @@
           "drill": 0.45
         }
       ],
-      "zones_allow_external_fillets": false
+      "zones_allow_external_fillets": true
     },
     "ipc2581": {
       "dist": "",
@@ -335,7 +301,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "Logic-Board.kicad_pro",
+    "filename": "logic-board.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -371,8 +337,53 @@
       {
         "bus_width": 12,
         "clearance": 0.2,
-        "diff_pair_gap": 0.15,
-        "diff_pair_width": 0.235,
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.2644,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "USB_DATA",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "via_diameter": 0.5,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.18,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "via_diameter": 0.5,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "clearance": 0.2,
+        "name": "Power",
+        "pcb_color": "rgb(0, 255, 67)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3,
+        "via_diameter": 0.5,
+        "via_drill": 0.3
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.2644,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
@@ -399,6 +410,10 @@
       {
         "netclass": "Power",
         "pattern": ""
+      },
+      {
+        "netclass": "USB_DATA",
+        "pattern": "/Processor/USB_D+"
       }
     ]
   },
