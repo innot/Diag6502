@@ -1,0 +1,168 @@
+(footprint "E6CC1205RGBC3UDA"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -2.4 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "ec79dd2b-9f06-4ed0-9360-0e2e88275f96")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "E6CC1205RGBC3UDA"
+		(at 0 3.55 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "6a093b4c-5b37-415f-9659-5a4d90e3300d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c429c37b-23d5-4987-8de2-d900ad20d66e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Reverse Mount, SMD,1.3x3.2mm RGB LED"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3ad1c298-9500-48ab-8f21-1b93b1ece72f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -2.8 -0.6)
+		(end -2.2 -0.6)
+		(stroke
+			(width 0.165)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e7cbdaea-93a5-42d5-a2a2-01f79eb7dc62")
+	)
+	(fp_line
+		(start -2.5 -0.9)
+		(end -2.5 -0.3)
+		(stroke
+			(width 0.165)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "162f3392-360f-4aa9-9655-b5e6f9afcde9")
+	)
+	(fp_circle
+		(center 2.2 -0.55)
+		(end 2.341421 -0.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "53b4f0ed-6da0-4bdd-8106-784fa3fe26ca")
+	)
+	(fp_rect
+		(start -2.2 -1.8)
+		(end 2.2 1.8)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "03cfe152-3ce6-49a6-9b2d-a8955b860485")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 5.05 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d99c4cc1-51ab-4404-b5cc-aa4b19fb224b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole roundrect
+		(at 0 0)
+		(size 1 1)
+		(drill oval 1.8 3)
+		(layers "*.Mask")
+		(roundrect_rratio 0.5)
+		(thermal_bridge_angle 45)
+		(uuid "2565fa47-bfc4-412f-bca3-03920715c2a5")
+	)
+	(pad "1" smd roundrect
+		(at 1.5 -0.55)
+		(size 0.8 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(thermal_bridge_angle 45)
+		(uuid "ad1c5285-450c-4819-9786-6998a0edc4a4")
+	)
+	(pad "2" smd roundrect
+		(at -1.5 -0.55)
+		(size 0.8 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(thermal_bridge_angle 45)
+		(uuid "ba4e42ac-c65f-4830-98a2-dfd9963bf757")
+	)
+	(pad "3" smd roundrect
+		(at 1.5 0.55)
+		(size 0.8 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(thermal_bridge_angle 45)
+		(uuid "0147f000-e57f-4436-85f0-26c7a8d4d365")
+	)
+	(pad "4" smd roundrect
+		(at -1.5 0.55)
+		(size 0.8 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(thermal_bridge_angle 45)
+		(uuid "2e836fae-5063-4594-9f7a-ae5782aef74f")
+	)
+	(group ""
+		(uuid "ad3bc4ec-9cf3-4141-be91-63414e02fcfe")
+		(members "162f3392-360f-4aa9-9655-b5e6f9afcde9" "e7cbdaea-93a5-42d5-a2a2-01f79eb7dc62")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/footprints.pretty/LED_RGB_1205_ReverseMount.step"
+		(offset
+			(xyz 0 0 -0.8)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -180 -0 -0)
+		)
+	)
+)

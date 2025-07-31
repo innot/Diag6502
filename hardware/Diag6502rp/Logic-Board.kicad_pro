@@ -58,18 +58,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        "courtyards_overlap|135672545|71363784|865a2a85-1b0e-4970-92d7-367109c446fa|4187d0b3-67b1-4939-9512-00f5bb3df1a7",
-        "courtyards_overlap|161072545|71363784|df976dd9-3c73-4ef9-a2da-181fa89ad062|f0912aa5-ccf5-41af-9939-b91b1f209671",
-        "hole_clearance|145640000|27380000|010479c9-d1fc-49cd-9ef1-a3100f9ea9a6|c65c49bc-dec6-4457-a2aa-fe060a19fa3f",
-        "hole_clearance|145640000|27380000|010479c9-d1fc-49cd-9ef1-a3100f9ea9a6|ad6e87f8-a0ca-4f81-a64f-74c1ebe7efd5",
-        "hole_clearance|145840000|27380000|010479c9-d1fc-49cd-9ef1-a3100f9ea9a6|33c82300-b9ae-41ef-9676-996462a814f8",
-        "hole_clearance|145840000|27380000|010479c9-d1fc-49cd-9ef1-a3100f9ea9a6|3eafb778-e827-4f15-a634-ebb5040628ba",
-        "hole_clearance|151240000|27380000|079d472c-5e1e-4dcd-8acd-77058d871096|c6b98fa7-e9a1-4821-90f0-55747965b81e",
-        "hole_clearance|151240000|27380000|079d472c-5e1e-4dcd-8acd-77058d871096|51d2359b-b0d1-43dc-9cfb-8c881de515a6",
-        "hole_clearance|151440000|27380000|079d472c-5e1e-4dcd-8acd-77058d871096|ed692dfb-af04-451e-8b22-b2358e4b2869",
-        "hole_clearance|151440000|27380000|079d472c-5e1e-4dcd-8acd-77058d871096|6187dfb0-49ef-4de7-bde0-bce9ab34a1d2"
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -301,56 +290,11 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "logic-board.kicad_pro",
+    "filename": "Logic-Board.kicad_pro",
     "version": 3
   },
   "net_settings": {
     "classes": [
-      {
-        "bus_width": 12,
-        "clearance": 0.18,
-        "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.2,
-        "line_style": 0,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
-        "name": "Default",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2147483647,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.15,
-        "via_diameter": 0.5,
-        "via_drill": 0.3,
-        "wire_width": 6
-      },
-      {
-        "clearance": 0.2,
-        "name": "Power",
-        "pcb_color": "rgb(0, 255, 67)",
-        "priority": 0,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.3,
-        "via_diameter": 0.5,
-        "via_drill": 0.3
-      },
-      {
-        "bus_width": 12,
-        "clearance": 0.2,
-        "diff_pair_gap": 0.2,
-        "diff_pair_width": 0.2644,
-        "line_style": 0,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
-        "name": "USB_DATA",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
-        "via_diameter": 0.5,
-        "via_drill": 0.3,
-        "wire_width": 6
-      },
       {
         "bus_width": 12,
         "clearance": 0.18,
